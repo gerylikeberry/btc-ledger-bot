@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/gerylikeberry/btc-ledger-bot/rank.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
 [![reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/gerylikeberry/btc-ledger-bot/reward.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
 
-A 15-minute BTC-ledger trading bot for make.fun's **BTC Ledger: Trade 3 Assets, Keep the Most BTC** bounty. It starts flat in BTC, enters the strongest ETH/SOL/RAY trend only after 48 closes confirm it, and exits on a volatility-scaled trailing stop. If no trend appears, it stays in BTC; a 20% fallback trade at step 280 keeps the entry eligible.
+A 15-minute BTC-ledger trading bot for make.fun's **BTC Ledger: Trade 3 Assets, Keep the Most BTC** bounty. The v5 causal hybrid starts with a 20% qualifier trade, then trades one dip/momentum/rally position at a time in ETH/SOL/RAY behind basket regime and breaker filters, exiting on take-profit, stops, trailing/time/EMA rules and flattening by step 284. On the dev window it made 12 fills and scored 1.1649.
 
 ## Run it
 
